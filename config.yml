@@ -1,0 +1,224 @@
+prefix: "&b&lFishy &8» &7"
+starting-balance: 1000
+
+scoreboard:
+  title: "&b&lFISHYSMP"
+  # Placeholders: {money} {kills} {deaths} {playtime} {online} {max} {player}
+  lines:
+    - "&7&m                    "
+    - "&a$ &fMoney: &a{money}"
+    - "&c⚔ &fKills: &c{kills}"
+    - "&4☠ &fDeaths: &4{deaths}"
+    - "&e⌚ &fPlaytime: &e{playtime}"
+    - "&b● &fOnline: &b{online}"
+    - ""
+    - "&7FishySMP"
+
+ah:
+  duration-hours: 48
+  tax-percent: 5
+  max-listings: 20
+  max-price: 1000000000000
+
+orders:
+  max-orders: 10
+  max-amount: 2304
+
+auction:
+  default-seconds: 60
+  max-seconds: 600
+  min-increment-percent: 5
+  tax-percent: 5
+  max-queue: 5
+
+tpa:
+  timeout-seconds: 60
+  warmup-seconds: 0     # 0 = instant teleport
+
+rtp:
+  cooldown-seconds: 10
+  overworld:
+    min: 250
+    max: 5000
+  nether:
+    min: 100
+    max: 1500
+  end:
+    min: 20
+    max: 70
+
+shop:
+  sell-ratio: 0.5     # /sell pays buy price * this
+  categories:
+    blocks:
+      name: "&aBlocks"
+      icon: GRASS_BLOCK
+      items:
+        COBBLESTONE: 4
+        STONE: 6
+        DIRT: 2
+        SAND: 4
+        GRAVEL: 4
+        OAK_LOG: 10
+        SPRUCE_LOG: 10
+        BIRCH_LOG: 10
+        OAK_PLANKS: 3
+        GLASS: 8
+        BRICKS: 20
+        OBSIDIAN: 120
+        TERRACOTTA: 12
+        WHITE_WOOL: 10
+        DEEPSLATE: 8
+        ANDESITE: 5
+        DIORITE: 5
+        GRANITE: 5
+        SANDSTONE: 6
+        QUARTZ_BLOCK: 60
+        CLAY_BALL: 6
+    ores:
+      name: "&bOres"
+      icon: DIAMOND
+      items:
+        COAL: 15
+        IRON_INGOT: 40
+        GOLD_INGOT: 60
+        COPPER_INGOT: 20
+        DIAMOND: 300
+        EMERALD: 250
+        LAPIS_LAZULI: 25
+        REDSTONE: 10
+        NETHERITE_INGOT: 5000
+    gear:
+      name: "&cGear"
+      icon: DIAMOND_CHESTPLATE
+      items:
+        DIAMOND_SWORD: 1000
+        DIAMOND_PICKAXE: 1500
+        DIAMOND_AXE: 1500
+        DIAMOND_SHOVEL: 500
+        DIAMOND_HELMET: 2000
+        DIAMOND_CHESTPLATE: 3200
+        DIAMOND_LEGGINGS: 2800
+        DIAMOND_BOOTS: 1600
+        IRON_SWORD: 300
+        IRON_PICKAXE: 400
+        SHIELD: 200
+        BOW: 150
+        CROSSBOW: 300
+        ARROW: 5
+        TOTEM_OF_UNDYING: 5000
+    food:
+      name: "&6Food"
+      icon: COOKED_BEEF
+      items:
+        BREAD: 8
+        COOKED_BEEF: 12
+        COOKED_PORKCHOP: 12
+        COOKED_CHICKEN: 10
+        COOKED_SALMON: 12
+        COOKED_COD: 10
+        GOLDEN_CARROT: 30
+        BAKED_POTATO: 6
+        PUMPKIN_PIE: 15
+        CAKE: 40
+        GOLDEN_APPLE: 400
+        ENCHANTED_GOLDEN_APPLE: 50000
+    nether:
+      name: "&4Nether"
+      icon: NETHERRACK
+      items:
+        NETHERRACK: 2
+        NETHER_BRICKS: 10
+        SOUL_SAND: 8
+        SOUL_SOIL: 6
+        BLACKSTONE: 6
+        GLOWSTONE: 30
+        MAGMA_BLOCK: 15
+        NETHER_WART: 15
+        QUARTZ: 20
+        BLAZE_ROD: 80
+        GHAST_TEAR: 500
+        CRYING_OBSIDIAN: 200
+        NETHERITE_SCRAP: 1200
+        ANCIENT_DEBRIS: 2500
+    end:
+      name: "&dThe End"
+      icon: END_STONE
+      items:
+        END_STONE: 15
+        PURPUR_BLOCK: 20
+        END_ROD: 40
+        CHORUS_FRUIT: 25
+        ENDER_PEARL: 100
+        ENDER_EYE: 200
+        DRAGON_BREATH: 800
+        SHULKER_SHELL: 1500
+        ELYTRA: 100000
+    redstone:
+      name: "&cRedstone"
+      icon: REDSTONE
+      items:
+        REDSTONE: 10
+        REPEATER: 30
+        COMPARATOR: 50
+        PISTON: 40
+        STICKY_PISTON: 60
+        OBSERVER: 40
+        HOPPER: 80
+        DISPENSER: 50
+        DROPPER: 40
+        TNT: 150
+        SLIME_BALL: 30
+        LEVER: 5
+        REDSTONE_TORCH: 12
+        TARGET: 60
+    farming:
+      name: "&2Farming"
+      icon: WHEAT
+      items:
+        WHEAT_SEEDS: 2
+        WHEAT: 4
+        CARROT: 4
+        POTATO: 4
+        BEETROOT_SEEDS: 2
+        SUGAR_CANE: 5
+        PUMPKIN: 8
+        MELON_SLICE: 3
+        BONE_MEAL: 6
+        BONE: 6
+        COCOA_BEANS: 6
+        CACTUS: 5
+        BAMBOO: 3
+        KELP: 3
+        HAY_BLOCK: 30
+        APPLE: 8
+        SWEET_BERRIES: 4
+    fishing:
+      name: "&3Fishing"
+      icon: COD
+      items:
+        FISHING_ROD: 100
+        COD: 6
+        SALMON: 6
+        TROPICAL_FISH: 20
+        PUFFERFISH: 20
+        INK_SAC: 8
+        LILY_PAD: 6
+        NAUTILUS_SHELL: 400
+        PRISMARINE_SHARD: 30
+        PRISMARINE_CRYSTALS: 40
+        HEART_OF_THE_SEA: 5000
+    misc:
+      name: "&eMisc"
+      icon: ENDER_CHEST
+      items:
+        EXPERIENCE_BOTTLE: 150
+        NAME_TAG: 500
+        SADDLE: 800
+        LEAD: 100
+        BOOK: 40
+        ANVIL: 250
+        ENCHANTING_TABLE: 800
+        ENDER_CHEST: 600
+        SHULKER_BOX: 2000
+        BEACON: 30000

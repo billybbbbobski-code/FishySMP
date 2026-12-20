@@ -1,0 +1,53 @@
+name: FishySMP
+version: 1.0.0
+main: dev.fishysmp.FishySMP
+api-version: '1.21'
+description: Economy, markets, teleport requests and scoreboard
+commands:
+  shop:
+    description: Open the server shop
+  sell:
+    description: Sell items to the server (/sell or /sell all)
+  ah:
+    description: Auction house (/ah, /ah sell <price>)
+    aliases: [auctionhouse]
+  auction:
+    description: Timed bidding auctions
+  bid:
+    description: Bid on the current auction
+  orders:
+    description: Browse buy orders and fill them
+  order:
+    description: Create a buy order (/order <item> <amount> <priceEach>)
+  rtp:
+    description: Random teleport (/rtp, /rtp nether, /rtp end)
+    aliases: [wild]
+  tpa:
+    description: Request to teleport to a player
+  tpahere:
+    description: Request a player to teleport to you
+  tpaccept:
+    description: Accept a teleport request
+    aliases: [tpyes]
+  tpdeny:
+    description: Deny a teleport request
+    aliases: [tpno]
+  tpcancel:
+    description: Cancel your outgoing teleport requests
+  balance:
+    description: Show your money
+    aliases: [bal, money]
+  pay:
+    description: Pay another player
+  baltop:
+    description: Richest players
+  eco:
+    description: Admin economy command
+    permission: fishysmp.admin
+  scoreboard:
+    description: Toggle the sidebar scoreboard
+    aliases: [sb]
+permissions:
+  fishysmp.admin:
+    description: Admin commands and force-cancel auctions
+    default: op
